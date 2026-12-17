@@ -1,4 +1,4 @@
-# Graph Tensor Asymptotic Rank | Wen Jiang
+# Graph Tensor Asymptotic Rank
 
 Research manuscripts on **asymptotic tensor rank of graph tensors**, with exact exponents, relaxation gaps, source files, and reproducibility materials.
 
@@ -11,7 +11,7 @@ These are separate manuscripts. In the equal-weight paper a single dimension is 
 
 ## The Asymptotic Rank of Weighted Cycle Tensors
 
-**Wen Jiang · Research manuscript**
+**Research manuscript**
 
 [Paper (PDF)](weighted-cycles/weighted_cycle_tensors_Wen_Jiang.pdf) · [Main theorem (LaTeX source)](weighted-cycles/weighted_cycle_tensors_Wen_Jiang.tex#L36-L75) · [Formula, worked example, and reproduction guide](weighted-cycles/) · [Source and certificates (ZIP)](weighted-cycles/weighted_cycle_tensors_Wen_Jiang_source_and_certificates.zip)
 
@@ -21,7 +21,7 @@ These are separate manuscripts. In the equal-weight paper a single dimension is 
 
 ## The Exact Asymptotic Rank Exponents of Cycle Graph Tensors
 
-**Wen Jiang, 2026 · Research manuscript**
+**Research manuscript · 2026**
 
 [Paper (PDF)](cn/cycle-graph-tensors-Wen-Jiang.pdf) · [Source and exact rational certificates (ZIP)](cn/cycle-proof-sources-and-certificates.zip) · [Reproduction guide](cn/)
 
